@@ -1,4 +1,0 @@
-Here's everything you ever wanted to know about Caffeine development.
-
-<div color: green>This should be green.</div>
-
